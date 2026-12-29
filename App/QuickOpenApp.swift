@@ -28,6 +28,9 @@ struct QuickOpenApp: App {
                         coordinator.state.showSetupWindow = false
                         openWindow(id: "setup")
                         NSApp.activate(ignoringOtherApps: true)
+                        SwiftUIWindowPositioner.centerOnMouseScreen(
+                            title: "QuickOpen Setup"
+                        )
                     }
                 }
         }
